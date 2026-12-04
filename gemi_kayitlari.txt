@@ -1,0 +1,9 @@
+Gemi: ty | Tip: Yuk | Tonaj: 9000.0 | Maliyet: 180,000.00 TL
+Gemi: yu | Tip: Yolcu | Tonaj: 800.0 | Maliyet: 42,400.00 TL
+Gemi: ae | Tip: Tanker | Tonaj: 789000.0 | Maliyet: 28,404,000.00 TL
+Gemi: ty | Tip: Yuk | Tonaj: 6000.0 | Maliyet: 120,000.00 TL
+Gemi: tyuu | Tip: Yolcu | Tonaj: 10000.0 | Maliyet: 530,000.00 TL
+Gemi: A | Tip: Yolcu | Tonaj: 90000.0 | Maliyet: 4,770,000.00 TL
+Gemi: t | Tip: Yolcu | Tonaj: 800.0 | Maliyet: 16,000.00 TL
+Gemi: t | Tip: Yolcu | Tonaj: 800.0 | Maliyet: 16,000.00 TL
+Gemi: yu | Tip: Yuk | Tonaj: 900.0 | Maliyet: 18,000.00 TL | Özel Hizmetler: Vinç Kullanımı, Lashing, Ambar Operasyonu
